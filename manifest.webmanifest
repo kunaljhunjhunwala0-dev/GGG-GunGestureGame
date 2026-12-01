@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Dhishkiyaon!",
+  "short_name": "Dhishkiyaon",
+  "description": "Comic finger-gun shooting game you play with your hand: aim with a finger gun and drop your thumb to fire at the cartoon goons. Spare the hostages!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#070a14",
+  "theme_color": "#070a14",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
